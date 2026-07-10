@@ -20,10 +20,15 @@ export async function fetcher<T>(
     }, { skipEmptyString: true, skipNull: true });
 
     console.log(url);
+    console.log("BASE_URL:", BASE_URL);
+    console.log("URL:", url);
+    console.log("Headers:", {
+    "x-cg-demo-api-key": API_KEY?.slice(0, 8) + "...",
+    });
 
     const response = await fetch(url, {
         headers: {
-            "x-cg-pro-api-key": API_KEY,
+            "x-cg-demo-api-key": API_KEY,
             "Content-Type": "application/json",
         } as Record<string, string>,
         next: { revalidate },
@@ -32,11 +37,17 @@ export async function fetcher<T>(
     if (!response.ok) {
   const errorBody = await response.json().catch(() => ({}));
 
-  console.log(response.status);
-  console.log(errorBody);
+  console.log("========== API ERROR ==========");
+  console.log("URL:", url);
+  console.log("Status:", response.status);
+  console.log("Response:", JSON.stringify(errorBody, null, 2));
 
   throw new Error(
-    `API Error: ${response.status}: ${errorBody.error || response.statusText}`
+    `API Error: ${response.status}: ${
+      errorBody.error ||
+      errorBody.status?.error_message ||
+      response.statusText
+    }`
   );
 }
 
