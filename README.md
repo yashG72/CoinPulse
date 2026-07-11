@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 CoinPulse
 
-## Getting Started
+CoinPulse is a modern cryptocurrency analytics dashboard built with **Next.js 16**, **TypeScript**, and the **CoinGecko API**. It provides real-time cryptocurrency market data, detailed coin information, interactive candlestick charts, trending coins, and a clean, responsive user interface.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- 📈 Real-time cryptocurrency market data
+- 🔥 Trending cryptocurrencies
+- 📊 Interactive candlestick charts
+- 💰 Detailed cryptocurrency overview
+- 🔍 Search cryptocurrencies
+- ⚡ Server-side data fetching for improved performance
+- 📱 Fully responsive design
+- 🎨 Modern UI built with Tailwind CSS and shadcn/ui
+- 🧩 Reusable and scalable component architecture
+
+---
+
+## 🛠️ Tech Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- CoinGecko API
+- Lightweight Charts
+- query-string
+
+---
+
+## 📂 Project Structure
+
+```text
+app/
+components/
+hooks/
+lib/
+public/
+constants.ts
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/yashG72/coinpulse.git
+```
+
+### Navigate to the project
+
+```bash
+cd coinpulse
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Create a `.env.local` file
+
+```env
+COINGECKO_BASE_URL=https://api.coingecko.com/api/v3
+COINGECKO_API_KEY=YOUR_API_KEY
+```
+
+### Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📡 API
 
-To learn more about Next.js, take a look at the following resources:
+This project uses the **CoinGecko API** to fetch real-time cryptocurrency data.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Endpoints used include:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Trending Coins
+- Coin Details
+- OHLC Data
+- Market Data
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📚 Learning Outcomes
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project helped me strengthen my understanding of:
+
+- Next.js App Router
+- Server Components & Server Actions
+- TypeScript Generics
+- API Integration
+- React Hooks
+- Reusable Component Design
+- Interactive Charts with Lightweight Charts
+- State Management
+- Responsive UI Development
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+Feel free to fork this repository and submit a pull request.
+
+---
+
+## 🙏 Acknowledgements
+
+This project was built for learning purposes and is inspired by the **JavaScript Mastery** tutorial.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Yash Goyal**
+
+- GitHub: https://github.com/yashG72
+- LinkedIn: https://www.linkedin.com/in/goyalyash28
